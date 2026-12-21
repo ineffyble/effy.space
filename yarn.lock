@@ -939,13 +939,13 @@ __metadata:
   linkType: hard
 
 "is-data-view@npm:^1.0.1, is-data-view@npm:^1.0.2":
-  version: 1.0.2
-  resolution: "is-data-view@npm:1.0.2"
+  version: 1.0.3
+  resolution: "is-data-view@npm:1.0.3"
   dependencies:
-    call-bound: ^1.0.2
-    get-intrinsic: ^1.2.6
-    is-typed-array: ^1.1.13
-  checksum: 31600dd19932eae7fd304567e465709ffbfa17fa236427c9c864148e1b54eb2146357fcf3aed9b686dee13c217e1bb5a649cb3b9c479e1004c0648e9febde1b2
+    call-bound: ^1.0.4
+    get-intrinsic: ^1.3.0
+    is-typed-array: ^1.1.15
+  checksum: 9aa75fbe485ee365dd8ed1b9f9d11da38e9355a9021e3b6adc85ae6c715dd9fc42c7012feaf3ad00b074304918c2594449e8906c93e83b5caed06a65af27a4f0
   languageName: node
   linkType: hard
 
@@ -1063,7 +1063,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-typed-array@npm:^1.1.13, is-typed-array@npm:^1.1.14, is-typed-array@npm:^1.1.15":
+"is-typed-array@npm:^1.1.14, is-typed-array@npm:^1.1.15":
   version: 1.1.15
   resolution: "is-typed-array@npm:1.1.15"
   dependencies:
